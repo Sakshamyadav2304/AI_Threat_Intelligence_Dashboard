@@ -1,0 +1,10 @@
+pandas==2.2.2
+numpy==1.26.4
+scikit-learn==1.5.0
+joblib==1.4.2
+streamlit==1.36.0
+plotly==5.22.0
+folium==0.16.0
+streamlit-folium==0.25.1
+# needed by streamlit, newer versions do not work with numpy 1.26.4
+pyarrow==16.1.0
